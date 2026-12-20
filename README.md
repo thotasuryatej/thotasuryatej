@@ -5,7 +5,7 @@
 
 <h3><code>thotasuryatej@github ~ $ ./contributions.sh</code></h3>
 
-<img src="./contrib.svg?v=72e41306" width="860" alt="My GitHub contributions this year, refreshed hourly" />
+<img src="./contrib.svg?v=12862ee4" width="860" alt="My GitHub contributions this year, refreshed hourly" />
 
 <br>
 <br>
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td valign="top"><img src="./portrait.svg" width="420" alt="Colour ASCII portrait of Surya Tej Thota, typed out from an illustration of Surya Tej" /></td>
-<td valign="top"><img src="./stats.svg?v=8f29585c" width="420" alt="Contribution streaks and totals, refreshed hourly" /></td>
+<td valign="top"><img src="./stats.svg?v=834fd18b" width="420" alt="Contribution streaks and totals, refreshed hourly" /></td>
 </tr>
 </table>
 
